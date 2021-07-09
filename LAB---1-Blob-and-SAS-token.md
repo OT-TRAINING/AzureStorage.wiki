@@ -11,6 +11,9 @@ To create a general-purpose v2 storage account in the Azure portal, follow these
 5.	Next, enter a name for your storage account. The name you choose must be unique across Azure. The name also must be between 3 and 24 characters in 
         length, and can include numbers and lowercase letters only.
 6.	Select a location for your storage account, or use the default location.
+
 Leave these fields set to their default values:
+
+
 ![](https://github.com/OT-TRAINING/AzureStorage/blob/main/storage/1.png)
 
