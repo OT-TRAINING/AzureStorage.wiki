@@ -12,5 +12,5 @@ To create a general-purpose v2 storage account in the Azure portal, follow these
         length, and can include numbers and lowercase letters only.
 6.	Select a location for your storage account, or use the default location.
 Leave these fields set to their default values:
-(https://github.com/OT-TRAINING/AzureStorage/blob/main/storage/1.png)
+![](https://github.com/OT-TRAINING/AzureStorage/blob/main/storage/1.png)
 
